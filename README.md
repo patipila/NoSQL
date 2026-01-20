@@ -1,9 +1,9 @@
-# NYC Yellow Taxi Trip Data Analysis 2016
+# NYC Yellow Taxi Trip Data Analysis 2015
 
 ## Projekt zaliczeniowy - Systemy Big Data i NoSQL
 
 ### Opis
-Analiza danych przejazdów taksówek w Nowym Jorku w roku 2016 z wykorzystaniem
+Analiza danych przejazdów taksówek w Nowym Jorku w roku 2015 z wykorzystaniem
 technologii Big Data (Apache Spark) oraz bazy NoSQL (MongoDB).
 
 ### Zbiór danych
@@ -59,7 +59,7 @@ technologii Big Data (Apache Spark) oraz bazy NoSQL (MongoDB).
 
 ### Struktura Projektu
 ```
-nyc-taxi-analysis-2016/
+nyc-taxi-analysis-2015/
 │
 ├── docker-compose.yml           # Orkiestracja kontenerów
 ├── Dockerfile.jupyter           # Własny obraz Jupyter z Spark 3.5.3
